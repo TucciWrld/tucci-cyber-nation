@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#17140f"/><stop offset="100%" stop-color="#0b0b0c"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f0c36a"/><stop offset="100%" stop-color="#c8871e"/></linearGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#2a2722" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect width="1200" height="900" fill="url(#grid)" opacity=".55"/>
+  <circle cx="980" cy="160" r="220" fill="#e6a93a" opacity=".08"/>
+  <circle cx="220" cy="760" r="260" fill="#e6a93a" opacity=".05"/>
+  <rect x="70" y="70" width="1060" height="760" rx="18" fill="none" stroke="#3a3530"/>
+  <rect x="110" y="130" width="430" height="640" rx="10" fill="#141312" stroke="#e6a93a" stroke-width="2"/>
+  <rect x="580" y="470" width="490" height="280" rx="10" fill="#171614" stroke="#3a3530"/>
+  <rect x="140" y="170" width="150" height="34" rx="17" fill="url(#acc)"/>
+  <text x="165" y="193" font-family="Georgia,serif" font-size="16" fill="#1a1408" font-weight="700" letter-spacing="3">KIT</text>
+  <text x="140" y="290" font-family="Arial Black,Arial,sans-serif" font-size="64" fill="#f3ecdf" font-weight="900">CLIENT</text>
+  <text x="140" y="365" font-family="Arial Black,Arial,sans-serif" font-size="64" fill="#f3ecdf" font-weight="900">PROPOSAL</text>
+  <text x="140" y="440" font-family="Arial Black,Arial,sans-serif" font-size="64" fill="#e6a93a" font-weight="900">&amp; PRICING</text>
+  <text x="140" y="505" font-family="Georgia,serif" font-size="28" fill="#cfc4ae" font-style="italic">Price clearly. Close faster.</text>
+  <text x="140" y="700" font-family="monospace" font-size="16" fill="#8f8778" letter-spacing="2">TUCCI CYBER NATION</text>
+  <text x="620" y="530" font-family="monospace" font-size="16" fill="#e6a93a" letter-spacing="3">WHAT YOU GET</text>
+  <text x="620" y="580" font-family="Arial,sans-serif" font-size="24" fill="#ddd3c2">Pricing calculator (CSV)</text>
+  <text x="620" y="620" font-family="Arial,sans-serif" font-size="24" fill="#ddd3c2">Proposal + scope templates</text>
+  <text x="620" y="660" font-family="Arial,sans-serif" font-size="24" fill="#ddd3c2">Invoice &amp; payment terms</text>
+  <text x="620" y="700" font-family="Arial,sans-serif" font-size="24" fill="#ddd3c2">Follow-up scripts</text>
+  <text x="620" y="430" font-family="Arial Black,Arial,sans-serif" font-size="28" fill="#f3ecdf">DIGITAL DOWNLOAD</text>
+</svg>

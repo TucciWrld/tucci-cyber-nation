@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b0f16"/><stop offset="0.55" stop-color="#07090d"/><stop offset="1" stop-color="#05070a"/>
+  </linearGradient>
+  <radialGradient id="glowA" cx="18%" cy="8%" r="70%">
+    <stop offset="0" stop-color="#fbbf24" stop-opacity="0.30"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowB" cx="92%" cy="88%" r="65%">
+    <stop offset="0" stop-color="#38bdf8" stop-opacity="0.22"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+    <path d="M60 0H0V60" fill="none" stroke="#ffffff" stroke-opacity="0.055" stroke-width="1"/>
+  </pattern>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fbbf24" stop-opacity="0.9"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0.1"/>
+  </linearGradient>
+</defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glowA)"/>
+  <rect width="1200" height="630" fill="url(#glowB)"/>
+  <rect x="30" y="30" width="1140" height="570" fill="url(#grid)" opacity="0.5"/>
+  <rect x="30" y="30" width="1140" height="570" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
+  <path d="M30 110V30h80" fill="none" stroke="#fbbf24" stroke-width="2"/>
+  <text x="66" y="88" font-family="JetBrains Mono" font-size="14" letter-spacing="5" fill="#fbbf24">TUCCI CYBER NATION / DIGITAL STORE</text>
+  <text x="62" y="248" font-family="Syne" font-weight="800" font-size="48" letter-spacing="-1" fill="#f4f1ea">BUILD INDEPENDENT.</text>
+  <text x="62" y="322" font-family="Syne" font-weight="800" font-size="54" letter-spacing="-1" fill="#f4f1ea">SHIP <tspan font-family="Instrument Serif" font-style="italic" font-weight="400" fill="#fbbf24">anyway.</tspan></text>
+  <text x="66" y="396" font-family="Space Grotesk" font-size="22" fill="#f4f1ea" fill-opacity="0.55">Launch kits, release planners and templates for independent creators.</text>
+  <line x1="66" y1="470" x2="1134" y2="470" stroke="url(#line)" stroke-width="1.5"/>
+  <text x="66" y="514" font-family="JetBrains Mono" font-size="12" letter-spacing="3.5" fill="#f4f1ea" fill-opacity="0.4">ONE-TIME PURCHASE / FILES YOU KEEP / NO SUBSCRIPTIONS</text>
+  <circle cx="1090" cy="170" r="58" fill="none" stroke="#38bdf8" stroke-opacity="0.6"/>
+  <circle cx="1090" cy="170" r="100" fill="none" stroke="#38bdf8" stroke-opacity="0.25"/>
+  <circle cx="1090" cy="170" r="6" fill="#38bdf8"/>
+</svg>
