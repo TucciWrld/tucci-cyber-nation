@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#101617"/><stop offset="100%" stop-color="#0a0b0c"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7ee6ea"/><stop offset="100%" stop-color="#2aaeb6"/></linearGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#232a2b" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect width="1200" height="900" fill="url(#grid)" opacity=".55"/>
+  <circle cx="960" cy="180" r="220" fill="#57d0d7" opacity=".09"/>
+  <circle cx="240" cy="760" r="260" fill="#57d0d7" opacity=".05"/>
+  <rect x="70" y="70" width="1060" height="760" rx="18" fill="none" stroke="#334042"/>
+  <rect x="110" y="130" width="430" height="640" rx="10" fill="#121617" stroke="#57d0d7" stroke-width="2"/>
+  <rect x="580" y="470" width="490" height="280" rx="10" fill="#15191a" stroke="#334042"/>
+  <rect x="140" y="170" width="170" height="34" rx="17" fill="url(#acc)"/>
+  <text x="162" y="193" font-family="Georgia,serif" font-size="16" fill="#082224" font-weight="700" letter-spacing="3">PLANNER</text>
+  <text x="140" y="290" font-family="Arial Black,Arial,sans-serif" font-size="64" fill="#f3ecdf" font-weight="900">SOCIAL</text>
+  <text x="140" y="365" font-family="Arial Black,Arial,sans-serif" font-size="64" fill="#f3ecdf" font-weight="900">CONTENT</text>
+  <text x="140" y="440" font-family="Arial Black,Arial,sans-serif" font-size="64" fill="#57d0d7" font-weight="900">OS</text>
+  <text x="140" y="505" font-family="Georgia,serif" font-size="28" fill="#c7d8d8" font-style="italic">30 days of posts, planned.</text>
+  <text x="140" y="700" font-family="monospace" font-size="16" fill="#849596" letter-spacing="2">TUCCI CYBER NATION</text>
+  <text x="620" y="530" font-family="monospace" font-size="16" fill="#57d0d7" letter-spacing="3">WHAT YOU GET</text>
+  <text x="620" y="580" font-family="Arial,sans-serif" font-size="24" fill="#d7e6e6">30-day content calendar (CSV)</text>
+  <text x="620" y="620" font-family="Arial,sans-serif" font-size="24" fill="#d7e6e6">Pillars + caption templates</text>
+  <text x="620" y="660" font-family="Arial,sans-serif" font-size="24" fill="#d7e6e6">DM-to-sale scripts</text>
+  <text x="620" y="700" font-family="Arial,sans-serif" font-size="24" fill="#d7e6e6">Weekly review tracker</text>
+  <text x="620" y="430" font-family="Arial Black,Arial,sans-serif" font-size="28" fill="#f3ecdf">DIGITAL DOWNLOAD</text>
+</svg>
